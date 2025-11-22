@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Informational Spectral Hyperattenuation Law — Cornelius Aurelius</title>
+
+<meta name="description" content="A public-facing scientific explanation and verification of the Informational Spectral Hyperattenuation Law. Demonstrates fourth-order diffusion, rapid high-frequency decay, spectral flattening, and harmonic attenuation in informational fields. Includes experiment, analysis, and peer review links.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<style>
+/* GLOBAL BRAND — BLACK + NEON BLUE */
+body {
+  margin: 0;
+  background: #000;
+  color: #9ee7ff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 70px 20px;
+  background: radial-gradient(circle at center, #001d2f, #000);
+  border-bottom: 2px solid #00c8ff;
+}
+header h1 {
+  font-size: 2.8rem;
+  color: #00c8ff;
+  margin: 0;
+  text-shadow: 0 0 28px #00c8ff;
+  animation: glow 3.5s infinite ease-in-out;
+}
+@keyframes glow {
+  0%   { text-shadow: 0 0 22px #00c8ff; }
+  50%  { text-shadow: 0 0 42px #32e8ff; }
+  100% { text-shadow: 0 0 22px #00c8ff; }
+}
+.timestamp {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  opacity: 0.6;
+}
+
+/* CONTENT */
+section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  line-height: 1.7;
+}
+h2 {
+  font-size: 1.9rem;
+  color: #00c8ff;
+  text-shadow: 0 0 10px #008fbf;
+  margin-bottom: 20px;
+}
+p, li {
+  font-size: 1.18rem;
+}
+
+/* CODE BLOCK */
+.code-block {
+  background: #00141f;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #00c8ff55;
+  color: #b1eaff;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+/* BOXES */
+.thoughtbox {
+  background: #001622;
+  border-left: 5px solid #00c8ff;
+  padding: 22px;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+.factbox {
+  background: #002035;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #00c8ff55;
+  margin-top: 40px;
+  box-shadow: 0 0 28px #00c8ff33 inset;
+}
+
+/* BUTTON */
+a.button {
+  display: inline-block;
+  padding: 14px 24px;
+  margin: 8px 12px 0 0;
+  background: #003a5c;
+  border-radius: 8px;
+  border: 1px solid #00c8ff;
+  color: #9ee7ff;
+  text-decoration: none;
+  transition: .3s;
+}
+a.button:hover { background: #005a8c; }
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 45px;
+  background: #000814;
+  border-top: 2px solid #00c8ff;
+  margin-top: 60px;
+}
+footer a {
+  color: #00c8ff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+footer a:hover { text-decoration: underline; }
+
+/* MOBILE */
+@media(max-width:600px){
+  header h1 { font-size: 2.3rem; }
+  h2 { font-size: 1.6rem; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Informational Spectral Hyperattenuation Law</h1>
+  <div class="timestamp">Verified: 22 November 2025</div>
+</header>
+
+<section>
+  <h2>Overview</h2>
+  <p>
+    This law describes how an informational field subjected to fourth-order diffusion 
+    (hyperdiffusion) experiences rapid suppression of its high-frequency components.  
+    The effect is spectral: each harmonic mode decays at a predictable rate, with  
+    higher frequencies attenuating significantly faster than lower ones.
+  </p>
+
+  <p style="font-size:1.3rem;text-align:center;color:#00c8ff;">
+    <b>Hyperdiffusion drives an accelerated collapse of high-frequency spectral energy.</b>
+  </p>
+
+  <p>
+    The phenomenon is observed across signal processing, fluid dynamics, 
+    informational geometry, advanced smoothing algorithms, and high-order PDE systems.
+  </p>
+</section>
+
+<section>
+  <h2>Computational Verification</h2>
+
+  <p>
+    The following experiment tracks the evolution of spectral magnitudes for a 
+    multi-frequency field under a fourth-order Laplacian operator.  
+    Each mode’s magnitude is recorded and analyzed across iterations.
+  </p>
+
+  <div class="code-block">
+<pre>
+# Broad-spectrum field
+A = sin(4x) + 0.5 sin(10x) + 0.4 sin(20x) + noise
+
+def lap(A): return roll(A,-1) - 2A + roll(A,1)
+def hyper_lap(A): return lap(lap(A))
+
+alpha = 0.00005
+modes = [2,4,6,10,20,30]
+
+for step in range(250):
+    F = abs(fft(A))
+    record magnitudes for each mode
+    A = A - alpha * hyper_lap(A)
+
+# Verified: every harmonic mode decreases monotonically.
+</pre>
+  </div>
+
+  <p>
+    Results indicate strict decay of all monitored spectral modes,
+    demonstrating the expected hyperdiffusive attenuation.  
+    (Source file: :contentReference[oaicite:1]{index=1})
+  </p>
+</section>
+
+<section>
+  <h2>Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>Vibrating Drumhead with Heavy Damping</b><br><br>
+    Small, rapid ripples disappear almost immediately.  
+    Large, slow undulations remain longer.  
+    This mirrors spectral hyperattenuation precisely.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Filtering High-Frequency Noise in Audio</b><br><br>
+    A strong low-pass filter kills sharp hiss and static quickly,  
+    while preserving slower harmonic structure.  
+    Hyperdiffusion behaves the same way mathematically.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Thought Patterns Settling</b><br><br>
+    Flickering, fast-changing mental noise vanishes first;  
+    deeper underlying structure takes longer to smooth.  
+    A cognitive parallel to spectral attenuation.
+  </div>
+</section>
+
+<section>
+  <h2>Scientific Interpretation</h2>
+
+  <ul>
+    <li>Hyperdiffusion applies the operator Δ², generating fourth-order smoothing.</li>
+    <li>Mode k decays approximately as exp(−α k⁴ t).</li>
+    <li>This produces extremely fast removal of high-k modes.</li>
+    <li>The spectral signature is a steep, frequency-dependent collapse curve.</li>
+  </ul>
+
+  <div class="factbox">
+    <h3 style="margin-top:0;color:#00c8ff;">Advanced Insight</h3>
+
+    <p>
+      In information geometry, the law expresses stability of high-order 
+      curvature-related energy under gradient descent.  
+      Hyperdiffusion serves as a powerful mechanism for:
+    </p>
+
+    <ul>
+      <li>removing sharp discontinuities</li>
+      <li>regularizing complex fields</li>
+      <li>flattening oscillatory structures</li>
+      <li>enhancing numerical stability in PDE solvers</li>
+    </ul>
+
+    <p>
+      The spectral decay curves resemble those found in  
+      <b>beam equations, biharmonic heat flow, and high-order denoising methods</b>.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Peer Review</h2>
+
+  <p>Feedback, proofs, and analytical generalisations can be submitted via:</p>
+
+  <a class="button" href="mailto:138licensing@gmail.com">Submit via Email</a>
+  <a class="button" href="https://zenodo.org/records/17362534" target="_blank">Submit via Zenodo</a>
+</section>
+
+<footer>
+  <p>© Cornelius Aurelius</p>
+  <p>
+    <a href="https://corneliusaurelius.com/">CORNELIUS AURELIUS MAINSITE</a> |
+    <a href="mailto:138licensing@gmail.com">Email</a> |
+    <a href="https://medium.com/@138licensing">Medium</a> |
+    <a href="https://zenodo.org/records/17362534">Zenodo</a> |
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram</a> |
+    <a href="https://www.linkedin.com/in/cornelius-aurelius-404805325/">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
